@@ -424,3 +424,12 @@ FodyWeavers.xsd
 
 # Official VS Code C# Dev Kit Extension exclusion
 #*.lscache
+
+build
+mx.scratch
+!.settings
+.mxproject
+cmake/
+*launch.json*
+.settings
+.vscode
